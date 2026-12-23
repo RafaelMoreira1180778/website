@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320">
+<rect width="960" height="320" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+<rect x="24" y="24" width="444" height="272" rx="8" fill="#161B22" stroke="#21262D"/>
+<text x="44" y="52" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.2" font-weight="600" fill="#8B949E" text-anchor="start" letter-spacing="0.9">AUROC BY CONFIGURATION (130 SCENARIOS)</text>
+<text x="44" y="106" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#E6EDF3" text-anchor="start">Full pipeline</text>
+<rect x="166" y="94" width="224" height="16" rx="4" fill="#0D1117" stroke="#262C36"/>
+<rect x="166" y="94" width="208.5" height="16" rx="4" fill="#3FB950"/>
+<line x1="278.0" y1="90" x2="278.0" y2="114" stroke="#484F58" stroke-dasharray="2 2"/>
+<text x="448" y="106" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#3FB950" text-anchor="end">0.931</text>
+<text x="44" y="154" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="400" fill="#E6EDF3" text-anchor="start">Falco only</text>
+<rect x="166" y="142" width="224" height="16" rx="4" fill="#0D1117" stroke="#262C36"/>
+<rect x="166" y="142" width="201.8" height="16" rx="4" fill="#58A6FF"/>
+<line x1="278.0" y1="138" x2="278.0" y2="162" stroke="#484F58" stroke-dasharray="2 2"/>
+<text x="448" y="154" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="500" fill="#58A6FF" text-anchor="end">0.901</text>
+<text x="44" y="202" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="400" fill="#E6EDF3" text-anchor="start">Wiz only</text>
+<rect x="166" y="190" width="224" height="16" rx="4" fill="#0D1117" stroke="#262C36"/>
+<rect x="166" y="190" width="164.4" height="16" rx="4" fill="#8B949E"/>
+<line x1="278.0" y1="186" x2="278.0" y2="210" stroke="#484F58" stroke-dasharray="2 2"/>
+<text x="448" y="202" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="500" fill="#8B949E" text-anchor="end">0.734</text>
+<text x="44" y="250" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="400" fill="#E6EDF3" text-anchor="start">Trivy only</text>
+<rect x="166" y="238" width="224" height="16" rx="4" fill="#0D1117" stroke="#262C36"/>
+<rect x="166" y="238" width="126.3" height="16" rx="4" fill="#F0883E"/>
+<line x1="278.0" y1="234" x2="278.0" y2="258" stroke="#484F58" stroke-dasharray="2 2"/>
+<text x="448" y="250" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="500" fill="#F0883E" text-anchor="end">0.564</text>
+<text x="278.0" y="280" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8" font-weight="500" fill="#636D7E" text-anchor="middle">0.500 = random</text>
+<rect x="492" y="24" width="444" height="272" rx="8" fill="#161B22" stroke="#21262D"/>
+<text x="512" y="52" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.2" font-weight="600" fill="#8B949E" text-anchor="start" letter-spacing="0.9">FULL PIPELINE: DEFAULT (τ=1) VS TUNED (τ=10)</text>
+<rect x="512" y="68" width="10" height="10" rx="2" fill="#58A6FF"/>
+<text x="528" y="76.5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" font-weight="500" fill="#8B949E" text-anchor="start">τ = 1 (default)</text>
+<rect x="646" y="68" width="10" height="10" rx="2" fill="#3FB950"/>
+<text x="662" y="76.5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" font-weight="500" fill="#8B949E" text-anchor="start">τ = 10 (peak F1 = 0.889)</text>
+<text x="512" y="124" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#E6EDF3" text-anchor="start">Precision</text>
+<rect x="604" y="106" width="244" height="12" rx="3" fill="#0D1117" stroke="#262C36"/>
+<rect x="604" y="106" width="198.6" height="12" rx="3" fill="#58A6FF"/>
+<text x="914" y="115.5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.2" font-weight="500" fill="#58A6FF" text-anchor="end">81.4%</text>
+<rect x="604" y="124" width="244" height="12" rx="3" fill="#0D1117" stroke="#262C36"/>
+<rect x="604" y="124" width="235.0" height="12" rx="3" fill="#3FB950"/>
+<text x="914" y="133.5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.2" font-weight="700" fill="#3FB950" text-anchor="end">96.3%</text>
+<text x="512" y="186" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#E6EDF3" text-anchor="start">Recall</text>
+<rect x="604" y="168" width="244" height="12" rx="3" fill="#0D1117" stroke="#262C36"/>
+<rect x="604" y="168" width="220.8" height="12" rx="3" fill="#58A6FF"/>
+<text x="914" y="177.5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.2" font-weight="500" fill="#58A6FF" text-anchor="end">90.5%</text>
+<rect x="604" y="186" width="244" height="12" rx="3" fill="#0D1117" stroke="#262C36"/>
+<rect x="604" y="186" width="201.3" height="12" rx="3" fill="#3FB950"/>
+<text x="914" y="195.5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.2" font-weight="700" fill="#3FB950" text-anchor="end">82.5%</text>
+<text x="512" y="248" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#E6EDF3" text-anchor="start">FPR ↓</text>
+<rect x="604" y="230" width="244" height="12" rx="3" fill="#0D1117" stroke="#262C36"/>
+<rect x="604" y="230" width="47.3" height="12" rx="3" fill="#58A6FF"/>
+<text x="914" y="239.5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.2" font-weight="500" fill="#58A6FF" text-anchor="end">19.4%</text>
+<rect x="604" y="248" width="244" height="12" rx="3" fill="#0D1117" stroke="#262C36"/>
+<rect x="604" y="248" width="7.3" height="12" rx="3" fill="#3FB950"/>
+<text x="914" y="257.5" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.2" font-weight="700" fill="#3FB950" text-anchor="end">3.0%</text>
+</svg>
