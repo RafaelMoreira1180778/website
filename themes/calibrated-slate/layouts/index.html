@@ -11,7 +11,7 @@
   <h1 class="hero-title">{{ .Site.Params.heroHeadline }}</h1>
   <p class="hero-desc">{{ .Site.Params.description }}</p>
   <div class="hero-actions">
-    <a class="btn-primary" href="{{ "posts/" | relURL }}">Read Field Notes →</a>
+    <a class="btn-primary" href="{{ "posts/" | relURL }}">Read posts →</a>
     {{- range .Site.Params.social }}
     <a class="social-link" href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .name }} ↗</a>
     {{- end }}
@@ -52,7 +52,7 @@
 {{- if $earlier }}
 <section class="earlier-section">
   <div class="section-head">
-    <h2 class="section-label">Earlier Field Notes</h2>
+    <h2 class="section-label">Older posts</h2>
     <a class="section-meta" href="{{ "posts/" | relURL }}">All posts →</a>
   </div>
   <ul class="notes-list">

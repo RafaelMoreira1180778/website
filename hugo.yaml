@@ -50,12 +50,12 @@ markup:
 
 params:
   author: "Rafael Moreira"
-  description: "Pragmatic engineering across Kubernetes, bare-metal hardware, Python, and Go. No hype — just architecture, benchmarks, and honest caveats."
+  description: "Notes on Kubernetes, hardware, Python, and Go from work and my homelab."
   keywords: "DevOps, Docker, Kubernetes, Cybersecurity, Homelab, Linux, Python, Go"
   dateFormat: "2006-01-02"
   since: 2021
   statusLine: "ONLINE · PORTO, PT · DEVOPS & SECURITY"
-  heroHeadline: "Systems, security, and homelab field notes."
+  heroHeadline: "Engineering notes and homelab builds."
   faviconSVG: "images/favicon.svg"
   favicon: "images/favicon.ico"
   favicon_32: "images/favicon_32.png"

@@ -18,9 +18,9 @@
   "author": "Rafael Moreira",
   "license": "MIT",
   "devDependencies": {
-    "wrangler": "^4.26.0"
+    "wrangler": "^4.177.0"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=22.19.0"
   }
 }
