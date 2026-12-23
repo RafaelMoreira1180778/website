@@ -29,4 +29,4 @@ If a problem calls for a tool I haven't touched yet, give me a week and I'll com
 
 My code lives on [GitHub](https://github.com/RafaelMoreira1180778), and my 3D-printable designs are on [MakerWorld](https://makerworld.com/en/@rafaelfausto).
 
-You can also find my links on the [homepage](/), reach me on [LinkedIn](https://www.linkedin.com/in/paulorafaelmoreira/), or grab a full resume from my [resume repository](https://github.com/RafaelMoreira1180778/resume).
+You can also find my links on the [homepage](/), reach me on [LinkedIn](https://www.linkedin.com/in/paulorafaelmoreira/), or view my [resume](https://rx.cv/rafaelmoreira/resume).
