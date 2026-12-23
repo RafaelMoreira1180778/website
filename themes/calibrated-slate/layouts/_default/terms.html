@@ -1,0 +1,13 @@
+{{- define "main" -}}
+<section>
+  <div class="section-head">
+    <h1 class="hero-title" style="font-size: 2rem; margin-bottom: 0.5rem;">{{ .Title }}</h1>
+    <span class="section-meta">{{ len .Data.Terms }} {{ .Data.Plural | upper }}</span>
+  </div>
+  <div class="article-tags" style="margin-top: 1.25rem;">
+    {{- range .Data.Terms.Alphabetical }}
+    <a class="tag-pill" href="{{ .Page.RelPermalink }}">{{ .Page.Title }} ({{ .Count }})</a>
+    {{- end }}
+  </div>
+</section>
+{{- end -}}

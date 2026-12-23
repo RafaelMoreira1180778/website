@@ -1,0 +1,24 @@
+{{- $route := "~/" -}}
+{{- if not .IsHome -}}
+  {{- $trimmed := strings.TrimSuffix "/" (strings.TrimPrefix "/" .RelPermalink) -}}
+  {{- if $trimmed -}}
+    {{- $route = printf "~/%s" $trimmed -}}
+  {{- end -}}
+{{- end -}}
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="brand-group">
+      <a class="brand-name" href="{{ "/" | relURL }}">{{ .Site.Title }}</a>
+      <span class="brand-path" aria-label="Current path">{{ $route }}</span>
+    </div>
+    <nav class="nav-group" aria-label="Primary">
+      {{- range .Site.Menus.main }}
+      <a class="nav-link" href="{{ .URL | relURL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a>
+      {{- end }}
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Cycle theme (Auto, Dark, Light)">
+        <span class="theme-dot" aria-hidden="true"></span>
+        <span id="theme-label">Auto</span>
+      </button>
+    </nav>
+  </div>
+</header>

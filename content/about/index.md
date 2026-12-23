@@ -1,35 +1,32 @@
 +++
-title = "About Me"
-description = "Section with information about me."
+title = "About"
+description = "Who I am, what I build, and where to find me."
 disableToc = true
 +++
 
-## Who am I?
+I'm Rafael Moreira, an engineer from Portugal.
 
-I am a Mid-Level (although I do **not** like these tiers) DevOps Engineer (also do not like this role, DevOps is an way of life not a specific role) that is trying to master Python, Go and develop the most beautiful engineering skills possible.
+People usually call what I do DevOps, though I've never liked the job title or the seniority tiers that come with it. DevOps is a way of working, not a single role.
 
-I am from Portugal and I have a Bachelor's degree in Informatics Engineering from ISEP and I am currently undertaking a Masters Degree in Cybersecurity and Systems Administration, also @ ISEP.
+## What I do
 
-## What do I do?
+Most of my day-to-day sits between infrastructure, security, and software. I build APIs, write tooling to take friction out of developer workflows, maintain CI/CD pipelines, and put out fires (pun intended, I used to be a volunteer firefighter).
 
-I work with multiple technology stacks to deliver development changes to multiple environments (CI/CD), as smooth as changes can be. That said, mostly I do scripting, I develop APIs, I put out fires (pun intended since I was a volunteer firefighter) and I run a small homelab to try out cool things.
+Outside of work, I run a homelab to test and break things before they matter, and I design and 3D-print hardware parts on the side.
 
-I work on tools to ease developer's problems during their work, to prevent catastrophes and minimize the impact of threats and to make life easier in general.
+## What I work with
 
-## What technologies do I work with?
+I spend most of my time with Python, Go, Bash, Kubernetes, Docker, Terraform, AWS, Azure, and observability stacks like Grafana, Loki, and Prometheus.
 
-I work with Kubernetes (K8s), Docker and mostly anything that is required of me. If I do not know it, give me one week and I will have answers for you.
+If a problem calls for a tool I haven't touched yet, give me a week and I'll come back with answers.
 
-I am proficient in BASH, Python (I consider myself a Guru actually), AWS and Azure, Terraform and multiple logging and tracing stacks, such as Grafana+Loki+Prometheus.
+## Education
 
-## What am I currently learning?
+- **MSc in Informatics Engineering (Cybersecurity and Systems Administration)**, ISEP (Instituto Superior de Engenharia do Porto), Sep 2023–Oct 2026. My dissertation, *Multi-Source Threat Detection and Risk Scoring in Kubernetes* (*Deteção de Ameaças Multi-Fonte e Pontuação de Risco em Kubernetes*), focused on a Go and Python operator that correlates runtime and static alerts from Falco, Trivy, and Wiz.
+- **BSc in Informatics Engineering**, ISEP (Instituto Superior de Engenharia do Porto), 2018–2021.
 
-I am currently improving my *guruness* in Python (Pydantic, FastAPI, the full stack) and I am learning Go from scratch, since Golang is the way to Go. I am also exploring OPA for deep and complex structured data validation, integration with APIs, etc.
+## Where to find my work
 
-## Where do I store my code?
+My code lives on [GitHub](https://github.com/RafaelMoreira1180778), and my 3D-printable designs are on [MakerWorld](https://makerworld.com/en/@rafaelfausto).
 
-I used to use [GitLab](https://gitlab.com/rafaelmoreira1180778) to host my code for all my projects, alongside multiple thoughts and small scripts, but since the changes in pricing and the support for self-hosted runners, I am mainly using [GitHub](https://github.com/RafaelMoreira1180778).
-
-## How may I contact you?
-
-My contacts are available at the [homepage](/) and at my [GitHub Page](https://github.com/RafaelMoreira1180778) but you can also get a complete resume at [RafaelMoreira1180778/resume GitHub repository](https://github.com/RafaelMoreira1180778/resume).
+You can also find my links on the [homepage](/), reach me on [LinkedIn](https://www.linkedin.com/in/paulorafaelmoreira/), or grab a full resume from my [resume repository](https://github.com/RafaelMoreira1180778/resume).

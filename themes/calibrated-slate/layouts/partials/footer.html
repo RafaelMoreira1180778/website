@@ -1,0 +1,71 @@
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>© {{ .Site.Params.since }}–{{ now.Year }} {{ .Site.Params.author }} · homelabrafael.com</span>
+    <div class="footer-links">
+      {{- range .Site.Params.social }}
+      <a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .name }} ↗</a>
+      {{- end }}
+      <a href="{{ "index.xml" | relURL }}">RSS</a>
+    </div>
+  </div>
+</footer>
+<script>
+  (function () {
+    var root = document.documentElement;
+    var btn = document.getElementById("theme-toggle");
+    var lbl = document.getElementById("theme-label");
+    var modes = ["auto", "dark", "light"];
+    var labels = { auto: "Auto", dark: "Dark", light: "Light" };
+
+    function currentMode() {
+      var attr = root.getAttribute("data-theme");
+      return attr === "dark" || attr === "light" ? attr : "auto";
+    }
+
+    function applyMode(mode) {
+      if (mode === "auto") {
+        root.removeAttribute("data-theme");
+        try { localStorage.removeItem("theme"); } catch (e) {}
+      } else {
+        root.setAttribute("data-theme", mode);
+        try { localStorage.setItem("theme", mode); } catch (e) {}
+      }
+      if (lbl) lbl.textContent = labels[mode];
+    }
+
+    if (lbl) lbl.textContent = labels[currentMode()];
+    if (btn) {
+      btn.addEventListener("click", function () {
+        var idx = modes.indexOf(currentMode());
+        applyMode(modes[(idx + 1) % modes.length]);
+      });
+    }
+
+    document.querySelectorAll(".copy-btn").forEach(function (button) {
+      button.addEventListener("click", function () {
+        var block = button.closest(".code-block");
+        var code = block ? block.querySelector("pre code") : null;
+        if (!code || !navigator.clipboard) return;
+        navigator.clipboard.writeText(code.innerText).then(function () {
+          var prev = button.textContent;
+          button.textContent = "Copied";
+          setTimeout(function () { button.textContent = prev; }, 1500);
+        });
+      });
+    });
+
+    document.querySelectorAll(".prose table").forEach(function (table) {
+      if (table.parentElement && table.parentElement.classList.contains("table-scroll")) return;
+      var wrapper = document.createElement("div");
+      wrapper.className = "table-scroll";
+      table.parentNode.insertBefore(wrapper, table);
+      wrapper.appendChild(table);
+    });
+  })();
+</script>
+{{- if or (.Page.Store.Get "hasMath") .Params.math }}
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.21/dist/katex.min.css" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.21/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.21/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
+{{- end }}

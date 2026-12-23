@@ -1,0 +1,73 @@
+{{- define "main" -}}
+{{- $posts := where site.RegularPages "Section" "posts" -}}
+{{- $latest := first 2 $posts -}}
+{{- $earlier := after 2 $posts -}}
+
+<section class="hero">
+  <div class="status-pill">
+    <span class="status-dot" aria-hidden="true"></span>
+    <span>{{ .Site.Params.statusLine }}</span>
+  </div>
+  <h1 class="hero-title">{{ .Site.Params.heroHeadline }}</h1>
+  <p class="hero-desc">{{ .Site.Params.description }}</p>
+  <div class="hero-actions">
+    <a class="btn-primary" href="{{ "posts/" | relURL }}">Read Field Notes →</a>
+    {{- range .Site.Params.social }}
+    <a class="social-link" href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .name }} ↗</a>
+    {{- end }}
+  </div>
+</section>
+
+{{- if $latest }}
+<section class="latest-section">
+  <div class="section-head">
+    <h2 class="section-label">Latest Posts</h2>
+    <span class="section-meta">{{ printf "%02d" (len $latest) }} LATEST</span>
+  </div>
+  <div class="latest-grid">
+    {{- range $latest }}
+    <a class="post-card" href="{{ .RelPermalink }}">
+      <div>
+        <div class="card-eyebrow">{{ .Date.Format $.Site.Params.dateFormat }} · {{ .ReadingTime }} MIN READ</div>
+        <h3 class="card-title">{{ .Title }}</h3>
+        {{- with .Description }}
+        <p class="card-desc">{{ . }}</p>
+        {{- else }}
+        <p class="card-desc">{{ .Summary | plainify | truncate 140 }}</p>
+        {{- end }}
+      </div>
+      {{- with .Params.tags }}
+      <div class="card-footer">
+        {{- range first 3 . }}
+        <span class="tag-pill">{{ . }}</span>
+        {{- end }}
+      </div>
+      {{- end }}
+    </a>
+    {{- end }}
+  </div>
+</section>
+{{- end }}
+
+{{- if $earlier }}
+<section class="earlier-section">
+  <div class="section-head">
+    <h2 class="section-label">Earlier Field Notes</h2>
+    <a class="section-meta" href="{{ "posts/" | relURL }}">All posts →</a>
+  </div>
+  <ul class="notes-list">
+    {{- range $earlier }}
+    <li class="note-row">
+      <span class="note-date">{{ .Date.Format $.Site.Params.dateFormat }}</span>
+      <a class="note-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
+      <div class="note-tags">
+        {{- range first 2 .Params.tags }}
+        <span class="tag-pill">{{ . }}</span>
+        {{- end }}
+      </div>
+    </li>
+    {{- end }}
+  </ul>
+</section>
+{{- end }}
+{{- end -}}

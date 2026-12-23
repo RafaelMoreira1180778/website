@@ -1,0 +1,8 @@
+name = "Calibrated Slate"
+license = "MIT"
+description = "Minimal dual-polarity Hugo theme for Rafael Moreira (homelabrafael.com)."
+min_version = "0.150.0"
+
+[author]
+  name = "Rafael Moreira"
+  homepage = "https://homelabrafael.com"

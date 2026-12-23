@@ -1,78 +1,87 @@
 baseurl: "https://homelabrafael.com"
-languageCode: "en-us"
-theme: hugo-coder
+locale: "en-us"
+theme: calibrated-slate
 enableGitInfo: true
 defaultContentLanguage: "en"
 enableEmoji: true
-title: "Homelabrafael"
+title: "Rafael Moreira"
 
-# Pagination configuration (updated for Hugo v0.148.1)
+# Pagination (Hugo v0.172.0)
 pagination:
-  pagerSize: 6
+  pagerSize: 10
 
 # Hugo build optimization for Cloudflare Workers
 publishDir: "public"
-minify: true
 enableRobotsTXT: true
+
+minify:
+  minifyOutput: true
 
 # Asset processing
 imaging:
   resampleFilter: "CatmullRom"
-  quality: 85
   anchor: "smart"
+  jpeg:
+    quality: 85
+  webp:
+    quality: 85
+  avif:
+    quality: 85
 
 # Build configuration
 build:
   writeStats: true
   useResourceCacheWhen: "fallback"
 
+# Syntax highlighting via CSS classes
+markup:
+  goldmark:
+    extensions:
+      passthrough:
+        enable: true
+        delimiters:
+          block: [["$$", "$$"], ["\\[", "\\]"]]
+          inline: [["$", "$"], ["\\(", "\\)"]]
+    renderer:
+      unsafe: true
+  highlight:
+    noClasses: false
+    lineNos: false
+
 params:
   author: "Rafael Moreira"
-  description: "Just an engineer's personal website, with thoughts, tutorials and rants about stuff engineers do."
-  keywords: "DevOps, Docker, Kubernetes, SysOps, Linux"
-  info:
-    - "Python Guru"
-    - "Hardware Enthusiast"
-    - "Engineer Through and Through"
-  avatarURL: images/avatar.jpg
-  dateFormat: "January 2, 2006"
-  commit: "https://github.com/RafaelMoreira1180778/Personal-Website/commit/"
+  description: "Pragmatic engineering across Kubernetes, bare-metal hardware, Python, and Go. No hype — just architecture, benchmarks, and honest caveats."
+  keywords: "DevOps, Docker, Kubernetes, Cybersecurity, Homelab, Linux, Python, Go"
+  dateFormat: "2006-01-02"
   since: 2021
-  colorScheme: "auto"
-  faviconSVG: "images/favicon.ico"
+  statusLine: "ONLINE · PORTO, PT · DEVOPS & SECURITY"
+  heroHeadline: "Systems, security, and homelab field notes."
+  faviconSVG: "images/favicon.svg"
   favicon: "images/favicon.ico"
   favicon_32: "images/favicon_32.png"
   favicon_16: "images/favicon_16.png"
   apple_touch_icon: "images/apple-touch-icon.png"
   social:
-    - name: Github
-      icon: fa-brands fa-github fa-2x
-      weight: 1
+    - name: GitHub
       url: https://github.com/RafaelMoreira1180778
-    - name: GitLab
-      icon: fa-brands fa-gitlab fa-2x
-      weight: 2
-      url: https://gitlab.com/rafaelmoreira1180778
     - name: LinkedIn
-      icon: fa-brands fa-linkedin fa-2x
-      weight: 3
       url: https://www.linkedin.com/in/paulorafaelmoreira/
+    - name: MakerWorld
+      url: https://makerworld.com/en/@rafaelfausto
 
 taxonomies:
   category: categories
   series: series
   tag: tags
-  author: authors
-  teste: teste
 
 languages:
   en:
-    languageName: ":en:"
+    label: "English"
     menu:
       main:
         - name: "Posts"
           weight: 1
           url: posts/
-        - name: "About Me"
+        - name: "About"
           weight: 2
           url: about/
